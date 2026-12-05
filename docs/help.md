@@ -30,7 +30,7 @@ AI Web Summarizer is a browser extension that uses artificial intelligence to su
 
 - **Firefox 142+** (for Firefox version) or **Chrome** (for Chrome version)
 - An API key from at least one supported provider:
-  - [OpenAI](https://platform.openai.com/api-keys) - Requires payment, offers GPT-5.6 Terra/Luna
+  - [OpenAI](https://platform.openai.com/api-keys) - Requires payment, offers GPT-6.1 Terra and GPT-5.6 Terra/Luna
   - [OpenRouter](https://openrouter.ai/keys) - Offers free tiers
 
 ---
@@ -146,13 +146,13 @@ On first use, the Settings panel opens automatically:
 
 **OpenAI**
 - Direct API access to OpenAI's models
-- Models: GPT-5.6 Terra (Balanced), GPT-5.6 Luna (Efficient)
+- Models: GPT-6.1 Terra (Balanced), GPT-5.6 Terra (Balanced), GPT-5.6 Luna (Efficient)
 - Requires paid API usage
 
 **OpenRouter**
 - Access to curated models via OpenRouter
 - Free tier with auto-selection of best available model
-- Available models: Gemini 3 Flash, DeepSeek V3.2, Claude Haiku 4.5, Claude Sonnet 4.6, Claude Opus 4.6, Mistral Small 3.2, GPT-5.4 Mini
+- Available models: Gemini 3 Flash, DeepSeek V4 Flash, Claude Haiku/Sonnet/Opus (Latest), Mistral Small 4, GPT Mini and GPT Luna (Latest)
 
 ### Content Extraction
 
@@ -313,6 +313,7 @@ When you change the target language, TTS automatically:
 - Pay per token (input + output)
 
 **Available Models**:
+- GPT-6.1 Terra (Balanced)
 - GPT-5.6 Terra (Balanced)
 - GPT-5.6 Luna (Efficient)
 
@@ -329,17 +330,20 @@ When you change the target language, TTS automatically:
 **Pricing**:
 - Offers free tier with limited daily usage
 - Paid plans available for heavier usage
-- Auto-selects best free model by default
+- The optional free router selects from available free models
 
 **Available Models**:
 - Auto (Best Free Model) - automatically selects the best free option
 - Gemini 3 Flash
-- DeepSeek V3.2
-- Claude Haiku 4.5
-- Claude Sonnet 4.6
-- Claude Opus 4.6
-- Mistral Small 3.2
-- GPT-5.4 Mini
+- DeepSeek V4 Flash
+- Claude Haiku (Latest)
+- Claude Sonnet (Latest)
+- Claude Opus (Latest)
+- GPT Mini (Latest)
+- GPT Luna (Latest)
+- Mistral Small 4
+
+Latest aliases resolve to the current model in their family, so their underlying model and pricing can change.
 
 ---
 
@@ -530,7 +534,7 @@ For full details, see [Privacy Policy](privacy-policy.md).
 
 1. **Original Language**: Summarize in the page's original language for better accuracy
 2. **Select Key Sections**: For long articles, summarize or translate key sections separately
-3. **Choose Right Model**: GPT-4o/Claude for quality, GPT-4o Mini/DeepSeek for cost
+3. **Choose Right Model**: Compare available GPT, Claude, and DeepSeek options and check current provider pricing
 4. **Specific Questions**: Use "Ask AI" feature for targeted information
 
 ### Saving Costs
@@ -547,6 +551,6 @@ For full details, see [Privacy Policy](privacy-policy.md).
 
 ---
 
-**Version**: Firefox 2.5.0 | Chrome 2.5.0
+**Version**: Firefox 2.5.1 | Chrome 2.5.1
 
-**Last Updated**: October 12, 2026
+**Last Updated**: December 6, 2026

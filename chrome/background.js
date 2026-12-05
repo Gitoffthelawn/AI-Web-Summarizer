@@ -8,12 +8,14 @@ const MODELS = {
     { id: 'google/gemini-3-flash-preview', name: 'Gemini 3 Flash' },
     { id: 'deepseek/deepseek-v4-flash', name: 'DeepSeek V4 Flash' },
     { id: '~anthropic/claude-haiku-latest', name: 'Claude Haiku (Latest)' },
-    { id: '~openai/gpt-mini-latest', name: 'GPT Mini (Latest)' },
-    { id: 'mistralai/mistral-small-2603', name: 'Mistral Small 4' },
     { id: '~anthropic/claude-sonnet-latest', name: 'Claude Sonnet (Latest)' },
     { id: '~anthropic/claude-opus-latest', name: 'Claude Opus (Latest)' },
+    { id: '~openai/gpt-mini-latest', name: 'GPT Mini (Latest)' },
+    { id: '~openai/gpt-luna-latest', name: 'GPT Luna (Latest)' },
+    { id: 'mistralai/mistral-small-2603', name: 'Mistral Small 4' },
   ],
   openai: [
+    { id: 'gpt-6.1-terra', name: 'GPT-6.1 Terra (Balanced)' },
     { id: 'gpt-5.6-terra', name: 'GPT-5.6 Terra (Balanced)' },
     { id: 'gpt-5.6-luna', name: 'GPT-5.6 Luna (Efficient)' },
   ]

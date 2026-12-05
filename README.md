@@ -13,7 +13,15 @@ A powerful browser extension that uses advanced AI models to instantly summarize
 
 ---
 
-## 📰 Latest Release: v2.5.0
+## 📰 Latest Release: v2.5.1
+
+### ✨ What's New
+- **GPT-6.1 Terra**: Available as an OpenAI model option alongside GPT-5.6 Terra and Luna; the default remains unchanged
+- **GPT Luna (Latest)**: Available through OpenRouter alongside the existing GPT Mini option
+
+---
+
+## 📰 Previous Release: v2.5.0
 
 ### ✨ What's New
 - **Selected-text fact checks**: Fact-checking from the popup or context menu uses highlighted text when available and clearly marks the result as selection-only
@@ -25,7 +33,7 @@ A powerful browser extension that uses advanced AI models to instantly summarize
 
 ---
 
-## 📰 Previous Release: v2.4.0
+## 📰 Earlier Release: v2.4.0
 
 ### ✨ What's New
 - **Configurable article text limit**: New "Article text limit" setting in Response & Content settings (1,000–100,000 chars, default 25,000) — applies to summaries, translations, fact checks, and chat context
@@ -87,8 +95,8 @@ You need an API key from one of the following providers:
 ## ✨ Key Features
 
 ### 🤖 Multi-Provider AI Support
-- **OpenAI**: GPT-5.6 Terra (Balanced), GPT-5.6 Luna (Efficient)
-- **OpenRouter**: Gemini 3 Flash, DeepSeek V3.2, Claude Haiku/Sonnet/Opus, Mistral Small 3.2
+- **OpenAI**: GPT-6.1 Terra (Balanced), GPT-5.6 Terra (Balanced), GPT-5.6 Luna (Efficient)
+- **OpenRouter**: Gemini 3 Flash, DeepSeek V4 Flash, Claude Haiku/Sonnet/Opus, GPT Mini/Luna (Latest), Mistral Small 4
 - **Free tier**: Auto-selects best free model via OpenRouter
 
 ### 🎯 Intelligent Content Extraction
@@ -140,14 +148,14 @@ See [docs/help.md](docs/help.md) for detailed usage guide, TTS controls, and fea
 
 | | Firefox | Chrome |
 |---|---|---|
-| Version | 2.5.0 | 2.5.0 |
+| Version | 2.5.1 | 2.5.1 |
 | Manifest | V2 | V3 |
 | Background | Event-driven script | Service worker |
 | Content limit | Configurable article text limit (1,000–100,000 chars, default 25,000) | Configurable article text limit (1,000–100,000 chars, default 25,000) |
 
-**API**: OpenAI (GPT-5.6 Terra/Luna) and OpenRouter (Gemini 3 Flash, DeepSeek V3.2, Claude Haiku/Sonnet/Opus, Mistral, free tier)
+**API**: OpenAI (GPT-6.1 Terra and GPT-5.6 Terra/Luna) and OpenRouter (Gemini 3 Flash, DeepSeek V4 Flash, Claude Haiku/Sonnet/Opus, GPT Mini/Luna, Mistral Small 4, free router)
 
-**Privacy**: Keys stored locally, no telemetry, no third-party data sharing. See [Privacy Policy](docs/privacy-policy.md) and [docs/help.md](docs/help.md#privacy--security).
+**Privacy**: Keys and usage metrics are stored locally. Page content and prompts are sent to the selected AI provider to process requests. See [Privacy Policy](docs/privacy-policy.md) and [docs/help.md](docs/help.md#privacy--security).
 
 ---
 
@@ -189,7 +197,7 @@ This project is open source. Feel free to use, modify, and distribute as you see
 ## 💡 Tips
 
 - **API Keys**: OpenAI at [platform.openai.com](https://platform.openai.com/) or OpenRouter at [openrouter.ai](https://openrouter.ai/)
-- **Model Selection**: GPT-5.6 Luna for cost-effective, GPT-5.6 Terra / Claude for quality
+- **Model Selection**: Compare GPT Luna (Latest) on OpenRouter with the available Terra and Claude options; check provider pricing before choosing
 - **Language**: Summarize in original language for better accuracy; use Translate to read in another language
 - **Long articles**: Content capped at your configured article text limit (default 25,000 chars) with notice shown
 
@@ -197,5 +205,5 @@ This project is open source. Feel free to use, modify, and distribute as you see
 
 ---
 
-**Version**: Firefox 2.5.0 | Chrome 2.5.0
-**Last Updated**: October 12, 2026
+**Version**: Firefox 2.5.1 | Chrome 2.5.1
+**Last Updated**: December 6, 2026
